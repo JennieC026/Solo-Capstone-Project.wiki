@@ -1,1 +1,2 @@
-![Untitled (12)](https://github.com/JennieC026/Solo-Capstone-Project/assets/125703981/17a59c6b-47b7-40f7-915e-48ca0cee6cc1)
+
+![Untitled (13)](https://github.com/JennieC026/Solo-Capstone-Project/assets/125703981/22f6b31a-82fb-4cbc-8e12-cd8b2e89ec71)
