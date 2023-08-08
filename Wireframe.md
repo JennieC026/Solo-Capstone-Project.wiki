@@ -1,10 +1,7 @@
 ## Splash Page
-![image](https://github.com/JennieC026/Solo-Capstone-Project/assets/125703981/ed94cbec-e5f4-4c99-a18a-8779718aa8de)
-
+![splash page](https://github.com/JennieC026/Solo-Capstone-Project/assets/125703981/1c65f04e-03df-4001-a0d7-a1aed2ffd932)
 
 ## Sign Up Form
-
-
 ![sign up](https://github.com/JennieC026/Solo-Capstone-Project/assets/125703981/75bc657e-26d5-4c3e-bd77-40a51fab9785)
 
 ## Log In Form
