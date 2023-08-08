@@ -19,3 +19,5 @@
 ## Comments
 ![view comments](https://github.com/JennieC026/Solo-Capstone-Project/assets/125703981/307a103c-8da9-4010-86bc-5438f922572c)
 
+![create comment page](https://github.com/JennieC026/Solo-Capstone-Project/assets/125703981/34f42f0c-d099-4d48-9972-68c827de1c5f)
+
