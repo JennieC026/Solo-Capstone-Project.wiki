@@ -16,6 +16,6 @@
 ## Dish
 ![dish](https://github.com/JennieC026/Solo-Capstone-Project/assets/125703981/2c123ffc-6482-4838-be4b-3e4197b2ad1b)
 
-##Comments
+## Comments
 ![view comments](https://github.com/JennieC026/Solo-Capstone-Project/assets/125703981/307a103c-8da9-4010-86bc-5438f922572c)
 
