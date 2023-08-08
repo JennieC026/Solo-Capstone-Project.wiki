@@ -35,23 +35,89 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the user menu.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying the landing page.
+    * I can log out of my account and be redirected to a page displaying the splash page.
       * So that I can easily log out to keep my information secure.
 
-## store
+## ShoppingCarts
 
-### Create Store
+### Add Dishes to Cart
 
-* As a logged in user, I want to be able to register new store.
-  * When I'm on the `/stores/register` page:
-    * I would like to be able to enter my store's details on a clearly laid out form.
-    * I can register and submit a new store.
-      * So that I can start to serve dishes though the store.
-    * I will be redirected to my newly created store page after i successfully created one.
-  * When I enter invalid data on the store-register form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
-      * So that I can try again without needing to refill forms I entered valid data into.
-    
+* As a logged in user, I want to add dishes to my shopping cart.
+  * When I'm on the `/stores/:storeId/dishes/:dishId` page:
+    * I can click an "Add 1 to order" button in the dish detail page.
+      * So that I can select the dish I want to purchase.
+    * After clicking "Add 1 to order":
+      * The dish I desired is added in the cart and will be ready to purchase.
+  * When I'm on the `/stores/:storeId` page:
+    * I can click an "+" button next to a dish.
+      * So that I can select dishes I want to purchase.
+     * After clicking "Add 1 to order":
+      * The dish I desired is added in the cart and will be ready to purchase.
+
+
+
+
+### View Cart
+
+* As a logged in user, I want to view all the dishes in my shopping cart.
+  * When I'm on the home page and press the cart button on the right of the navigation bar:
+    * A modal will pop up and I can see a list of all the shopping carts from different stores and dishes I've added.
+      * When I click  a specific shopping cart inside my shopping carts menu:
+        * I can see a list of all dishes I've added, including their quantities and prices.
+        * So that I can review my selections and make any necessary changes before purchasing.
+
+### Update Cart Quantity
+
+* As a logged-in user, I want to change the quantity of a dish in my shopping cart.
+  * When I'm on the home page and press the cart button on the right of the navigation bar:
+    * A modal will pop up and I can see a list of all the shopping carts from different stores and dishes I've added.
+      * When I click  a specific shopping cart inside my shopping carts menu:
+        * Next to each dish, I can adjust the quantity using arrow buttons.
+          * So that I can decide on the exact number of portions I want to purchase.
+
+### Remove Dishes or Clear Cart
+
+* As a logged-in user, I want to remove individual dishes or clear my entire cart.
+  * When I'm on the home page and press the cart button on the right of the navigation bar:
+    * A modal will pop up and I can see a list of all the shopping carts from different stores and dishes I've added.
+      * When I click  a specific shopping cart inside my shopping carts menu:
+        * Next to each dish, I can remove the dish using arrow buttons.
+        * When I click a "..." button next to the store name:
+          * I can find and click a "Clear Cart" button to remove all dishes.
+
+### Checkout and Complete Order
+
+* As a logged-in user, I want to proceed to checkout and finalize my purchase.
+  * On the shopping cart detail page:
+    * I can click a "Checkout" button to review my final order.
+    * I can then click a "Complete Order" button to finalize my purchase.
+      * So that I can confirm my order and get my dishes delivered to me.
+
+## Comments
+
+### Post Comments(On Stores)
+
+* As a logged-in user, I want to post comments on stores or dishes.
+  * When I'm on the `/stores/:storeId` page:
+    * I can see a comment input field where I can type and submit my comment.
+      * So that I can share my thoughts and feedback about the store or dish with other users.
+
+### View Comments(On Stores)
+
+* As a logged-in or logged-out user, I want to view comments left by other users on stores and dishes.
+  * When I'm on the `/stores/:storeId` page:
+    * I can see a list of comments left by other users.
+      * So that I can learn about the experiences and opinions of other users.
+
+### Edit or Delete Comments(On Stores)
+
+* As the author of a comment, I want to be able to edit or delete my comments.
+  * When I view a comment I've posted:
+    * I can click an "Edit" button to modify my comment.
+    * I can click a "Delete" button to remove my comment.
+      * So that I can correct mistakes or change my feedback if I change my mind.
+
+## Stores
 
 ### Viewing Store
 
@@ -59,46 +125,16 @@
   * When I'm on the `/stores` page:
     * I can view the stores.
       * So that I can select a store I want to start an order.
-  * When I'm on the `/:username/stores` pages:
-    * I can view the stores owned by myself.
 
 * As a logged in or logged out user, I want to be able to view a specific store and its associated food items and comments.
   * When I'm on the `/stores/:id` page:
     * I can view the details of the store, as well as the associated food items and comments.
       * So that I can select the dishes I want to order, or add a comment for the store.
 
-### Updating Store
 
-* As a logged in user and store owner, I want to be able to edit my store by clicking an Edit button associated with the store.
-  * When I'm on the  `/stores/:id`, or `/:username/stores` pages:
-    * I can click "Edit" to make permanent changes to store I have registered.
-      * So that I can fix any errors I make in my restaurant.
-      * I will be redirected to my newly updated store page after I successfully updated it.
+## Dishes
 
-### Deleting Store
-
-* As a logged in user and store owner, I want to be able to delete my store by clicking a Delete button associated with the store.
-  * When I'm on the  `/stores/:id`, or `/:username/stores` pages:
-    * I can click "Delete" to permanently delete a store I have registered.
-      * So that when I need to shut down my store, I can remove it.
-    * I will be redirect to the view all owned store page after I successfully delete the store.
-
-
-## dish
-
-### Create Dish
-
-* As a logged-in user, I want to add dishes offered by my store.
-  * When I'm on the `/store/:id/dishes/new` page:
-    * I would like to be able to enter my dish's details on a clearly laid out form.
-    * I can add submit a new dish for a store.
-      * So that I can start to serve this dish though the store.
-    * I will be redirected to my newly created dish detail page after i successfully created one.
-  * When I enter invalid data on the new dish form:
-    * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
-      * So that I can try again without needing to refill forms I entered valid data into.
     
-
 ### Viewing Dishes
 
 * As a logged in or logged out user, I want to be able to view a selection of the dishes.
@@ -111,18 +147,3 @@
     * I can view the details of this dish, as well as the store name it belongs to.
       * So that I can order this dish.
 
-### Updating Dish
-
-* As a logged in user and store owner, I want to be able to edit the dish belongs to my store by clicking an Edit button associated with this dish.
-  * When I'm on the  `/stores/:storeId/dishes/:dishId` pages:
-    * I can click "Edit" to make permanent changes to dish I have added.
-      * So that I can fix any errors I make in this dish.
-    * I will be redirected to my newly updated dish detail page after i successfully updated one.
-
-### Deleting Dish
-
-* As a logged in user and store owner, I want to be able to delete my dish by clicking a Delete button associated with the dish detail page.
-  * When I'm on the  `/stores/:storeId/dishes/:dishId` pages:
-    * I can click "Delete" to permanently delete a dish offered my store.
-      * So that when my store is no longer offer this dish, I can remove it.
-    * I will be redirected to the store page after I successfully delete a dish belongs to the store.
